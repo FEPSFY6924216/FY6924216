@@ -139,7 +139,7 @@ hr.new5 {
         }
 
         tr:nth-child(even) {
-            background-color: #9cfaff;
+            background-color: #D3D3D3;
         }
 </style>
 <style>
@@ -184,44 +184,87 @@ p.ex1 {
 </table>
    <h3 id="Abstract" style="font-family: Calibri"><b>Abstract</h3></b>
     <p style="font-family:Calibri"> 
-      This paper presents a novel adaptive active learning strategy. The most accurate classification model from a heterogeneous classifier pool is selected at each learning epoch. Our goal is to achieve
-greater incremental improvement in accuracy, compared to using a single type of classification model throughout the process. The strategy is evaluated on benchmark data sets.
-We further consider an application to texture classification problems in sonar mosaic imagery and compare it with non-adaptive active learning and traditional machine learning approaches.
-Our results show that...We conclude that... poo poo
+      This paper examines the increasing need for flood protection infrastructure, particularly levees, in our ever-changing, modern-day society. By investigating the flood of New Orleans and the plethora of engineering errors that contributed to it, it became evident that various governmental bodies and teams of engineers have at times, underestimated the risk of flooding. Neglecting their maintenance and construction, upon other aspects, and lead to an unnecessarily high risk of flooding.
     
    </p>
 
-   <h3 id="Introduction" style="font-family: Calibri"><b>1.0 INTRODUCTION </h2></b>
+   <h2 id="Introduction" style="font-family: Calibri"><b>1.0 INTRODUCTION </h2></b>
    <p id="Introduction_InText" style="font-family:Times New Roman">
-     Active Learning (Angluin, 1988, Cohn et al., 1994) is a paradigm where a concept is learnt by an intelligent machine through the interaction of an oracle with the machine system, over a sequence of
-learning epochs. A distinctive component in an active system is the querying strategy, used to sample candidate training instances from a pool and evaluate them for informativeness, i.e., their potential
-to improve the classification model. Various strategies have been proposed including; Query by Committee (Seung et al., 1992), Monte Carlo estimation (Roy and McCallum, 2001), uncertainty
-sampling (Lewis and Gale, 1994) and version space reduction (margin sampling) (Tong and Koller, 2001). Irrespective of how the most informative pattern instances are chosen at each epoch they are
-presented for labeling, to a machine (database) or human oracle that has knowledge of the class labels. After adding the newly labeled instances to the current training set, a revised model is
-subsequently induced. A goal of this process is to achieve an efficient, incremental advancement of learning at each epoch. The process is continued until some stopping criterion has been met, such as
-reaching a stage where information from the selected instances is contrary to the model, causing the
-classifier confidence to drop, as in Vlachos (2008)
+    Levees, or dykes, are perhaps one of the most vital infrastructures in aiding human wellbeing globally. Among the 7,000km of linear flood defences in the UK alone, nearly eight thousand five hundred times the height of the words tallest building the Burj Khalifa, (Environment Agency, 2022) ¹ Levees are a crux infrastructure. Designed to protect us from one of the most devastating natural disasters. Flooding. And to Physically exclude overflowing waters along entire waterways such as rivers or coastlines (Army.mil, 2022) ². They are so vital in fact, that many human settlements and thus our modern way of life may not exist as it is without them. (Smith, Stockton, Loudière, 2013 p. 5) ³.
   </p>
   
-<h3 id="Charecteristics" style="font-family: Calibri"><b>2.0 CHARECTERISTICS </h2></b>
-   <p id="Charecteristics_InTextt" style="font-family:Times New Roman">
+<h2 id="Charecteristics" style="font-family: Calibri"><b>2.0 CHARECTERISTICS </h2></b>
+   <p id="Charecteristics_InText" style="font-family:Times New Roman">
    
-   <img src="Screenshot 2026-11-26 125738.png" alt="Fig. 2.1" width="200" height="100" class="center">
+ There are multiple common levee components. In contrast, not all of these are necessary for every levee. (Deniaud, 2013 p. 100) ³ This section along with figure 2.1 endeavours to provide insight into noteworthy components.
+
+<h5><b>2.1. FOUNDATION SOILS</b></h5>
+
+Consisting of the area underneath the structure, it is responsible for bearing the weight of the levee while providing the primary stability. (Deniaud, 2013 p. 100) ³
+
+<h5><b>2.2 EARTHFILLS</b></h5>
+
+ Recognised as the most voluminous component, the Earthfall consists of fine-grained soils. For example, clay or silt. It provides resistance against water pressure and minimises “through seepage” (Deniaud, 2013, p. 101) ³
+
+<h5><b>2.3 CRESTS</b></h5>
+
+The crest of a levee resides at the top of the structure. It is key in providing protection from external factors such as rain and hail. And in allowing access to the landside of the levee. (Deniaud, 2013 p. 103) ³
+
+<h5><b>2.4 FLOOD WALLS</b></h5>
+
+Flood walls take the form of a separate, often reinforced concrete wall situated at the crest of a levee. (www.geo.fu-berlin.de, 2016) ⁴ Designed to provide further support against flood waters and to prevent the need to expand the entire levee. Thus, saving considerable space. (Burdick, 2013 p. 278) ³ These parts are all shown in figure 2.1.
+
+</p>
+
+   <img src="Screenshot 2026-11-26 125738.png" alt="Fig. 2.1" width="200" height="300" class="center">
 
       
    
-   <h3 id="Investigating" style="font-family: Calibri"><b>3.0 INVESTIGATING THE FLOOD OF NEW ORLEANS</h2></b>
+   <h2 id="Investigating" style="font-family: Calibri"><b>3.0 INVESTIGATING THE FLOOD OF NEW ORLEANS </h2></b>
    <p id="Investigating_InText" style="font-family:Times New Roman">
    
+Hurricane Katrina was a devastative tropical storm, which affected multiple U. S states on August 29, 2005. (Brunkard, Namulanda, Ratard, 2008) ⁵ Due to multiple critical engineering errors, (Andersen et al, 2007, p 54) ⁶ it claimed Over 1000 deaths and over $100 billion in damages, (National Hurricane Center, 2018) ⁷ far more than it would have had the levees not failed. (Andersen et al, 2007, p 54) ⁶
+
+<h5><b>3.1 17th STREET CANAL BREACH</b></h5>
+
+The first breach was at “6:30 am on August 29” (Andersen et al, 2007, p 47) ⁶ in the 17th street canal. During which a “450-foot-long section of I-wall” (Andersen et al, 2007, p 47) ⁶ (a type of flood wall) gave way. Uniquely however, it was not breached due to strain or other factors. Indeed, the water level prior to failure was multiple feet below the design limits. (Andersen et al, 2007, p 47) ⁶ 
+
+The nature of failure lies in the foundation soils. As the structure resided over weak soil, the entire levee shifted due to the force from the canal waters. And the subsequent failure ensued. (Andersen et al, 2007, p 47) ⁶ This was due to an overestimation by engineers in the strength of the soil. (Andersen et al, 2007, p 47) ⁶
+
+<h5><b>3.2 LONDON AVENUE CANAL BREACHES</b></h5>
+Occurring at around 6 to 7am on August 29th, and unlike the breach at the 17th street canal, this breach was due to water slowly seeping through the erroneously layered, permeable sand situated below the marsh layer as outlined in figure 2.1.
+
+FIGURE WEARAERREGRTGFWEJ54Y3
+
+
+and as the pressure from the water flow exceeded the weight of the sand and marsh above it, a stream of water gradually moved above to the surface. After which erosions created ever expanding streams of water, which undermined the structural stability of the levee and resulted in the subsequent failure.
+
+<h5><b>3.3 OTHER LEVEE BREACHES</b></h5>
+
+The reasoning behind many of the 50 total failures can be associated with overtopping, shown in figure 2.2, and erosion alone. (Andersen et al, 2007, p 57) Furthermore, it seems well grounded levees resisted the flood waters best. (Andersen et al, 2007, p 57)
+
+
    
-     <h3 id="grow" style="font-family: Calibri"><b>4.0 THE GROWING IMPORTANCE OF FLOOD PROTECTION </h2></b>
+     <h2 id="grow" style="font-family: Calibri"><b>4.0 THE GROWING IMPORTANCE OF FLOOD PROTECTION </h2></b>
    <p id="grow_InText" style="font-family:Times New Roman">
    
-    
-    <h3 id="conc" style="font-family: Calibri"><b>4.0 CONCLUSION</h2></b>
-   <p id="conc_InText" style="font-family:Times New Roman">
+   This section aims to highlight the causes of an increased sea level and to emphasise the eventual need for more, carefully designed and maintained flood protection infrastructure like levees.
    
- 
+<h5><b>4.1 AN INCREASED SEA LEVEL</b></h5>
+The main causes of a rising sea levels include thermal expansion of water, an influx from land-based ice melt and differences in the storage of water globally. Historically, global warming has been the chief factor. Accounting for a 20cm increase in sea level globally. A magnitude unseen in the last 3000 years. (Met Office, 2021) This unprecedented rise demands solutions. And barring global cooling, which could potentially take centauries, (Moseman, Sokolov 2023) a high-quality system of global flood protections is critical.
+
+<h5><b>4.2 SYSTEMATIC SHORTCOMINGS</b></h5>
+
+in the U.S alone conservative estimates point to $21 billion required to maintain high risk levees. (Halpin, 2018, p. 4) with others reaching $70 billion.
+
+
+   
+    
+    
+    <h3 id="conc" style="font-family: Calibri"><b>conclusions</h3></b>
+   <p id="conc_InText" style="Calibri">
+   
+ Ultimately, governmental bodies must fund and legislate the undoubtedly large-scale operations required to maintain and improve flood protection infrastructures. To prevent catastrophic scenarios like the New Orleans floods from occurring, it also falls upon civil engineers, particularly in assessment and maintenance roles, to keep a rigorous and pragmatic mindset so that disasters like the New Orleans floods may never occur again.
  
   
    <h3 id="References" style="font-family: Calibri"><b>References</h3></b>
@@ -269,10 +312,8 @@ classifier confidence to drop, as in Vlachos (2008)
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction_InText");
-    const AnalysisCount = displayWordCount("Analysis_InText");
-    const Analysis2Count = displayWordCount("Analysis2_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount + Analysis2Count ;
+    const totalWordCount = IntroductionCount ;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
